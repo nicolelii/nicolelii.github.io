@@ -197,3 +197,16 @@ span.highlight {
     transition: none;
   }
 }
+
+/* Clickable publication cards: a .card-link inside a .pub-card stretches
+   its click target over the whole card. */
+.pub-card {
+  position: relative;
+}
+
+.pub-card .card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+}
